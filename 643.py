@@ -1,4 +1,4 @@
-## LeetCode 75 - Q14
+### LeetCode 75 - Q14
 
 class Solution:
     def findMaxAverage(self, nums: list[int], k: int) -> float:

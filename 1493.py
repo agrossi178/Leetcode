@@ -1,4 +1,4 @@
-## LeetCode 75 - Q17
+### LeetCode 75 - Q17
 
 class Solution:
     def longestSubarray(self, nums: list[int]) -> int:

@@ -1,4 +1,4 @@
-## LeetCode 75 - Q18
+### LeetCode 75 - Q18
 
 class Solution:
     def largestAltitude(self, gain: list[int]) -> int:

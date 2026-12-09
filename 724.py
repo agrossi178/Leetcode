@@ -1,4 +1,4 @@
-## LeetCode 75 - Q19
+### LeetCode 75 - Q19
 
 class Solution:
     def pivotIndex(self, nums: list[int]) -> int:

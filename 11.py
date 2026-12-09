@@ -1,4 +1,4 @@
-## LeetCode 75 - Q12
+### LeetCode 75 - Q12
 
 class Solution:
     def maxArea(self, height: list[int]) -> int:

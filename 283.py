@@ -1,4 +1,4 @@
-## LeetCode 75 - Q10
+### LeetCode 75 - Q10
 
 class Solution:
     def moveZeroes(self, nums: list[int]) -> None:

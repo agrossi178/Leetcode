@@ -1,4 +1,4 @@
-## LeetCode 75 - Q2
+### LeetCode 75 - Q2
 
 class Solution:
     def gcdOfStrings(self, str1: str, str2: str) -> str:
